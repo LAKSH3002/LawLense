@@ -6,3 +6,5 @@ FAISS - Facebook AI Similarity Search
 Library to store embeddings (vectors of your text) and quickly find the most similar ones to a query embedding.
 Without FAISS, your chatbot would have to manually compare your query with all articles → very slow.
 With FAISS, search happens in milliseconds, even with thousands of articles.
+
+New Updates on the way

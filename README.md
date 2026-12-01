@@ -19,3 +19,5 @@ Part 5: The Union: 52-151
 Part 12: Finance, property, Contracts and Suits: 264-300A
 
 Part 13: Trade, commerce and inter course within the territory of India: 301-307
+
+Reopened the project on 1st December 2026 and trying to make updates
